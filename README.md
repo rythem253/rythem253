@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Rythem Sharma
 
-🎓 Computer Science student at **MacEwan University** | Edmonton, Canada.
+<h2>🎓 Computer Science Student | MacEwan University</h2>
 
-I'm passionate about software development, cybersecurity, and cloud infrastructure. I enjoy building practical applications, exploring new technologies, and developing secure, scalable solutions.
+I'm passionate about **software development, cybersecurity, and cloud infrastructure**. I enjoy building practical applications, exploring new technologies, and developing secure and scalable solutions.
 
 ## 💻 Languages
 
@@ -24,7 +24,8 @@ I'm passionate about software development, cybersecurity, and cloud infrastructu
 ## 🚀 Featured Projects
 
 ### 📈 Algorithmic Trading Simulator
-**Python | SQLite | SQL | Streamlit | REST APIs**
+
+**Languages & Technologies:** Python, SQLite, SQL, Streamlit, REST APIs, Git
 
 - Built a live stock market data pipeline using the Finnhub API.
 - Implemented a moving average crossover trading strategy.
@@ -32,7 +33,8 @@ I'm passionate about software development, cybersecurity, and cloud infrastructu
 - Developed an interactive dashboard displaying live trading metrics and signals.
 
 ### 🔐 Entra ID Security Lab with Splunk
-**Microsoft Entra ID | Splunk | MITRE ATT&CK**
+
+**Languages & Technologies:** Microsoft Entra ID, Splunk, MITRE ATT&CK, IAM, MFA
 
 - Built a cloud identity environment with role-based access control.
 - Implemented MFA and tested authentication security.
@@ -40,7 +42,8 @@ I'm passionate about software development, cybersecurity, and cloud infrastructu
 - Created security dashboards and detection rules for suspicious activity.
 
 ### 🔑 Encrypted Password Manager
-**Python | Tkinter | Fernet**
+
+**Languages & Technologies:** Python, Tkinter, Fernet, Cryptography
 
 - Developed a desktop password manager to securely store credentials.
 - Implemented Fernet encryption to protect stored passwords.
