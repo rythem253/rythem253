@@ -35,7 +35,7 @@ I'm passionate about **software development, cybersecurity, and cloud infrastruc
 ## 💻 Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,c,cs,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,c,html,css" />
 </p>
 
 ## 🛠️ Technological Tools
