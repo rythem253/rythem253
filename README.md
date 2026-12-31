@@ -4,23 +4,6 @@
 
 I'm passionate about **software development, cybersecurity, and cloud infrastructure**. I enjoy building practical applications, exploring new technologies, and developing secure and scalable solutions.
 
-## 💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,c,cs,html,css" />
-</p>
-
-## 🛠️ Technologies & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,dotnet,sqlite,mongodb,git,github,azure,linux,vscode" />
-</p>
-
-- **Frameworks:** Streamlit, Tkinter, WinForms, ReaLTaiizor
-- **Cloud & Security:** Microsoft Entra ID, IAM, MFA, Splunk, MITRE ATT&CK
-- **Databases:** SQLite, MongoDB, SQL
-- **Other:** REST APIs, Git, GitHub
-
 ## 🚀 Featured Projects
 
 ### 📈 Algorithmic Trading Simulator
@@ -48,6 +31,23 @@ I'm passionate about **software development, cybersecurity, and cloud infrastruc
 - Developed a desktop password manager to securely store credentials.
 - Implemented Fernet encryption to protect stored passwords.
 - Built a graphical interface for adding, searching, and deleting credentials.
+
+## 💻 Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,c,cs,html,css" />
+</p>
+
+## 🛠️ Technological Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,dotnet,sqlite,mongodb,git,github,azure,linux,vscode" />
+</p>
+
+- **Frameworks:** Streamlit, Tkinter, WinForms, ReaLTaiizor
+- **Cloud & Security:** Microsoft Entra ID, IAM, MFA, Splunk, MITRE ATT&CK
+- **Databases:** SQLite, MongoDB, SQL
+- **Other:** REST APIs, Git, GitHub
 
 ## 📚 Currently Expanding My Knowledge
 
